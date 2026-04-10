@@ -72,7 +72,7 @@ class AgentState(TypedDict):
 # ─────────────────────────────────────────────
 # LLM + Tools binding
 # ─────────────────────────────────────────────
-llm = get_llm(temperature=0)
+llm = get_llm(temperature=1)
 llm_with_tools = llm.bind_tools(ALL_TOOLS)
 
 
